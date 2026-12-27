@@ -1,0 +1,11 @@
+---
+import type { Proyecto } from "../data/proyectos";
+const { titulo, descripcion, tecnologias } = Astro.props as Proyecto;
+---
+<article class="rounded-xl border border-gray-300 p-5 transition hover:-translate-y-1 hover:border-acento">
+  <h3 class="text-lg font-semibold">{titulo}</h3>
+  <p class="mt-2">{descripcion}</p>
+  <ul class="mt-4 flex flex-wrap gap-2 text-sm text-acento">
+    {tecnologias.map((t) => <li class="rounded-full border border-acento px-3 py-1">{t}</li>)}
+  </ul>
+</article>

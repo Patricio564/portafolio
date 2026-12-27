@@ -1,9 +1,10 @@
 ---
 import "../styles/global.css";
-import TarjetaProyecto from "../components/my-astro-project/TarjetaProyecto.astro";
+import TarjetaProyecto from "../components/TarjetaProyecto.astro";
 import { proyectos } from "../data/proyectos";
+import "@fontsource-variable/inter";
 ---
-<html lang="es">
+<html lang="es" class="scroll-smooth">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width" />
@@ -17,11 +18,22 @@ import { proyectos } from "../data/proyectos";
   <a href="#contacto" class="hover:underline">Contacto</a>
 </nav>
     <header class="py-12">
-      <h1 class="text-3xl font-bold md:text-5xl">Patricio Muñoz Herras</h1>
+      <h1 class="text-acento font-bold md:text-5xl">Patricio Muñoz Herras</h1>
       <p class="mt-3">Desarrollador web en formación. Aprendo construyendo.</p>
     </header>
+
+    <section id="sobre-mi" class="py-12">
+  <h2 class="mb-4 text-2xl font-semibold">Sobre mí</h2>
+  <p>Estudié programación y sigo aprendiendo con proyectos propios.
+     Ahora practico Astro, TypeScript y bases de datos.</p>
+</section>
+
+<section id="contacto" class="py-12">
+  <h2 class="mb-4 text-2xl font-semibold">Contacto</h2>
+  <a href="pmherras@gmail.com" class="underline">Escríbeme</a>
+</section>
     <main>
-      <h2 class="mb-4 text-2xl font-semibold">Proyectos</h2>
+      <h2 id="proyectos" class="mb-4 text-2xl font-semibold">Proyectos</h2>
       <div class="grid gap-4 md:grid-cols-2">
         {proyectos.map((p) => <TarjetaProyecto {...p} />)}
       </div>
