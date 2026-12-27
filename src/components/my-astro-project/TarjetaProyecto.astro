@@ -1,0 +1,8 @@
+---
+import type { Proyecto } from "../../data/proyectos";
+const { titulo, descripcion } = Astro.props as Proyecto;
+---
+<article class="rounded-x1 border border-gray-300 p-5">
+<h3 class="text-xl font-semibold">{titulo}</h3>
+<p class="mt-2">{descripcion}</p>
+</article>
