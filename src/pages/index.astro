@@ -2,22 +2,34 @@
 import BloqueProyecto from "../components/BloqueProyecto.astro";
 import { proyectos } from "../data/proyectos";
 import "../styles/global.css";
+import Petalos from "../components/Petalos.astro";
+import BotonTema from "../components/BotonTema.astro";
 ---
 <html lang="es" class="scroll-smooth">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width" />
     <title>Patricio Muñoz Herras</title>
+
+    <script is:inline>
+  const tema = localStorage.getItem("tema");
+  const oscuro = tema ? tema === "oscuro" : matchMedia("(prefers-color-scheme: dark)").matches;
+  document.documentElement.classList.toggle("oscuro", oscuro);
+</script>
+
   </head>
 
   <body class="bg-fondo text-texto">
+    <Petalos />
     <nav class="sticky top-0 z-10 flex gap-6 bg-panel px-6 py-4 text-sm font-semibold shadow-sm">
       <span class="mr-auto">PMH</span>
       <a href="#proyectos">Proyectos</a>
       <a href="#sobre-mi">Sobre mí</a>
       <a href="#contacto">Contacto</a>
+      <BotonTema />
     </nav>
     <main class="mx-auto max-w-5xl px-6">
+      
       <header class="py-20 md:py-32">
         <h1 class="text-4xl font-bold md:text-6xl">Patricio Muñoz Herras</h1>
         <p class="mt-4 text-lg">Desarrollador web en formación. Aprendo construyendo.</p>
@@ -36,5 +48,8 @@ import "../styles/global.css";
         <a href="pmherras@gmail.com" class="text-acento underline">Sobre mí</a>
       </section>
     </main>
+    <footer class="mt-16 border-t border-texto/10 py-8 text-center text-sm opacity-70">
+        Patricio Muñoz Herras · Hecho con Astro y Tailwind
+    </footer>
   </body>
 </html>

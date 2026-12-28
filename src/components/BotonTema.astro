@@ -1,0 +1,8 @@
+<button id="boton-tema" type="button" class="cursor-pointer">🌓 Tema</button>
+
+<script>
+  document.querySelector("#boton-tema")?.addEventListener("click", () => {
+    const oscuro = document.documentElement.classList.toggle("oscuro");
+    localStorage.setItem("tema", oscuro ? "oscuro" : "claro");
+  });
+</script>

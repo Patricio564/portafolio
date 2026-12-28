@@ -8,11 +8,10 @@
   --font-sans: "Inter Variable", sans-serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --color-fondo: #18181b;
-    --color-panel: #27272a;
-    --color-texto: #f4f4f5;
-    --color-acento: #60a5fa;
-  }
+:root.oscuro {
+  color-scheme: dark;
+  --color-fondo: #18181b;
+  --color-panel: #27272a;
+  --color-texto: #f4f4f5;
+  --color-acento: #60a5fa;
 }
