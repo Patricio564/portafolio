@@ -1,7 +1,7 @@
 ---
 const { titulo, descripcion, tecnologias, imagen, invertido } = Astro.props;
 ---
-<article class="grid overflow-hidden rounded-2xl bg-panel shadow-sm md:grid-cols-2">
+<article class="grid overflow-hidden rounded-2xl bg-panel shadow-sm transition hover:-translate-y-1 hover:shadow-xl md:grid-cols-2">
   <div class="flex flex-col justify-center p-8">
     <h3 class="text-3xl font-bold">{titulo}</h3>
     <p class="mt-3">{descripcion}</p>
@@ -9,6 +9,4 @@ const { titulo, descripcion, tecnologias, imagen, invertido } = Astro.props;
   </div>
   <img src={imagen} alt={`Captura de ${titulo}`}
     class:list={["h-72 w-full object-cover", invertido && "md:order-first"]} />
-
-      <article class="grid overflow-hidden rounded-2xl bg-panel shadow-sm transition hover:-translate-y-1 hover:shadow-xl md:grid-cols-2"></article>
 </article>
