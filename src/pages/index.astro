@@ -1,10 +1,7 @@
 ---
-import "../styles/global.css";
-import TarjetaProyecto from "../components/TarjetaProyecto.astro";
+import BloqueProyecto from "../components/BloqueProyecto.astro";
 import { proyectos } from "../data/proyectos";
-import "@fontsource-variable/inter";
-import BloqueProyecto from "../components/bloqueProyecto.astro";
-
+import "../styles/global.css";
 ---
 <html lang="es" class="scroll-smooth">
   <head>
@@ -12,33 +9,32 @@ import BloqueProyecto from "../components/bloqueProyecto.astro";
     <meta name="viewport" content="width=device-width" />
     <title>Patricio Muñoz Herras</title>
   </head>
-  <body class="mx-auto max-w-6xl p-6 bg-white text-gray-900 dark:bg-gray-950 dark:text-gray-100">
 
-    <nav class="sticky top-0 z-10 flex items-center gap-6 bg-white py-4 text-sm font-bold uppercase tracking-wider text-gray-900 shadow-sm">
-  <span class="mr-auto text-acento">PMH</span>
-  <a href="#proyectos">Proyectos</a>
-  <a href="#contacto" class="rounded-full bg-black px-4 py-2 text-white">Contacto</a>
-</nav>
-    <header class="py-12">
-      <h1 class="text-acento font-bold md:text-5xl">Patricio Muñoz Herras</h1>
-      <p class="mt-3">Desarrollador web en formación. Aprendo construyendo.</p>
-    </header>
-
-    <section id="sobre-mi" class="py-12">
-  <h2 class="mb-4 text-2xl font-semibold">Sobre mí</h2>
-  <p>Estudié programación y sigo aprendiendo con proyectos propios.
-     Ahora practico Astro, TypeScript y bases de datos.</p>
-</section>
-
-<section id="contacto" class="py-12">
-  <h2 class="mb-4 text-2xl font-semibold">Contacto</h2>
-  <a href="pmherras@gmail.com" class="underline">Escríbeme</a>
-</section>
-    <main>
-      <h2 id="proyectos" class="mb-4 text-2xl font-semibold">Proyectos</h2>
-      <div class="space-y-8">
-  {proyectos.map((p, i) => <BloqueProyecto {...p} invertido={i % 2 === 1} />)}
-      </div>
+  <body class="bg-fondo text-texto">
+    <nav class="sticky top-0 z-10 flex gap-6 bg-panel px-6 py-4 text-sm font-semibold shadow-sm">
+      <span class="mr-auto">PMH</span>
+      <a href="#proyectos">Proyectos</a>
+      <a href="#sobre-mi">Sobre mí</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <main class="mx-auto max-w-5xl px-6">
+      <header class="py-20 md:py-32">
+        <h1 class="text-4xl font-bold md:text-6xl">Patricio Muñoz Herras</h1>
+        <p class="mt-4 text-lg">Desarrollador web en formación. Aprendo construyendo.</p>
+        <a href="#proyectos" class="mt-8 inline-block rounded-full bg-acento px-6 py-3 font-semibold text-fondo">Ver proyectos</a>
+      </header>
+      <section id="proyectos" class="space-y-8 py-12">
+        <h2 class="text-2xl font-semibold">Proyectos</h2>
+        {proyectos.map((p, i) => <BloqueProyecto {...p} invertido={i % 2 === 1} />)}
+      </section>
+      <section id="sobre-mi" class="py-12">
+        <h2 class="mb-4 text-2xl font-semibold">Sobre mí</h2>
+        <p>Ahora practico Astro, typescript y base de datos.</p>
+      </section>
+      <section id="contacto" class="py-12">
+        <h2 class="mb-4 text-2xl font-semibold">Contacto</h2>
+        <a href="pmherras@gmail.com" class="text-acento underline">Sobre mí</a>
+      </section>
     </main>
   </body>
 </html>
