@@ -1,0 +1,31 @@
+---
+const petalos = Array.from({ length: 18 }, (_, i) => ({
+  izquierda: (i * 37) % 100,
+  duracion: 9 + (i % 6) * 2,
+  retraso: -(i * 1.7),
+}));
+---
+<div class="pointer-events-none fixed inset-0 overflow-hidden" aria-hidden="true">
+  {petalos.map((p) => (
+    <span style={`left:${p.izquierda}%; animation-duration:${p.duracion}s; animation-delay:${p.retraso}s`}></span>
+  ))}
+</div>
+
+<style>
+  span {
+    position: absolute;
+    top: -20px;
+    width: 12px;
+    height: 12px;
+    border-radius: 100% 0 100% 0;
+    background: var(--color-acento);
+    opacity: 0.25;
+    animation: caer linear infinite;
+  }
+  @keyframes caer {
+    to { transform: translate(80px, 110vh) rotate(360deg); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    div { display: none; }
+  }
+</style>
