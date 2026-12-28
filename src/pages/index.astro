@@ -3,6 +3,8 @@ import "../styles/global.css";
 import TarjetaProyecto from "../components/TarjetaProyecto.astro";
 import { proyectos } from "../data/proyectos";
 import "@fontsource-variable/inter";
+import BloqueProyecto from "../components/bloqueProyecto.astro";
+
 ---
 <html lang="es" class="scroll-smooth">
   <head>
@@ -10,12 +12,12 @@ import "@fontsource-variable/inter";
     <meta name="viewport" content="width=device-width" />
     <title>Patricio Muñoz Herras</title>
   </head>
-  <body class="mx-auto max-w-4xl p-6 bg-white text-gray-900 dark:bg-gray-950 dark:text-gray-100">
+  <body class="mx-auto max-w-6xl p-6 bg-white text-gray-900 dark:bg-gray-950 dark:text-gray-100">
 
-    <nav class="flex gap-4 text-sm">
-  <a href="#proyectos" class="hover:underline">Proyectos</a>
-  <a href="#sobre-mi" class="hover:underline">Sobre mí</a>
-  <a href="#contacto" class="hover:underline">Contacto</a>
+    <nav class="sticky top-0 z-10 flex items-center gap-6 bg-white py-4 text-sm font-bold uppercase tracking-wider text-gray-900 shadow-sm">
+  <span class="mr-auto text-acento">PMH</span>
+  <a href="#proyectos">Proyectos</a>
+  <a href="#contacto" class="rounded-full bg-black px-4 py-2 text-white">Contacto</a>
 </nav>
     <header class="py-12">
       <h1 class="text-acento font-bold md:text-5xl">Patricio Muñoz Herras</h1>
@@ -34,8 +36,8 @@ import "@fontsource-variable/inter";
 </section>
     <main>
       <h2 id="proyectos" class="mb-4 text-2xl font-semibold">Proyectos</h2>
-      <div class="grid gap-4 md:grid-cols-2">
-        {proyectos.map((p) => <TarjetaProyecto {...p} />)}
+      <div class="space-y-8">
+  {proyectos.map((p, i) => <BloqueProyecto {...p} invertido={i % 2 === 1} />)}
       </div>
     </main>
   </body>
