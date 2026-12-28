@@ -1,1 +1,16 @@
-"files.associations": { "*.css": "tailwindcss" }
+{
+    "css.lint.unknownAtRules": "ignore",
+    "scss.lint.unknownAtRules": "ignore",
+    "less.lint.unknownAtRules": "ignore",
+    "cSpell.language": "en, es",
+    "cSpell.words": [
+        "fondo",
+        "texto",
+        "acento",
+        "tailwindcss"
+
+    ],
+    "files.associations": {
+        "*.css": "tailwindcss"
+    }
+}
