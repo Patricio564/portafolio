@@ -1,46 +1,31 @@
-# Astro Starter Kit: Basics
+# Portafolio de Patricio Muñoz Herras
 
-```sh
-npm create astro@latest -- --template basics
+Mi sitio personal para mostrar mis proyectos y lo que estoy aprendiendo.
+
+**Demo:** https://portafolio-rouge-theta.vercel.app/
+
+## Funcionalidades
+- Diseño adaptable a celular y computador
+- Modo claro y oscuro, con la preferencia guardada
+- Animación de pétalos, desactivada si el sistema pide reducir movimiento
+
+## Tecnologías
+Astro, Tailwind CSS, TypeScript y Vercel.
+
+## Cómo ejecutarlo
+Requiere Node.js 22.23.4 o superior.
+
+```bash
+npm install
+npm run dev
 ```
+Abre http://localhost:4321
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+## Estructura
+- `src/pages/`: páginas del sitio
+- `src/components/`: piezas reutilizables
+- `src/data/`: lista de proyectos
+- `src/styles/`: colores y estilos globales
 
-## 🚀 Project Structure
-
-Inside of your Astro project, you'll see the following folders and files:
-
-```text
-/
-├── public/
-│   └── favicon.svg
-├── src
-│   ├── assets
-│   │   └── astro.svg
-│   ├── components
-│   │   └── Welcome.astro
-│   ├── layouts
-│   │   └── Layout.astro
-│   └── pages
-│       └── index.astro
-└── package.json
-```
-
-To learn more about the folder structure of an Astro project, refer to [our guide on project structure](https://docs.astro.build/en/basics/project-structure/).
-
-## 🧞 Commands
-
-All commands are run from the root of the project, from a terminal:
-
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
-
-## 👀 Want to learn more?
-
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+## Uso de IA
+Desarrollo este proyecto con apoyo de Claude para revisar errores, proponer código y explicarme conceptos.
