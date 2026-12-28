@@ -8,7 +8,7 @@ const { titulo, descripcion, tecnologias, imagen, invertido } = Astro.props;
     <p class="mt-4 text-sm opacity-70">{tecnologias.join(" · ")}</p>
   </div>
   <img src={imagen} alt={`Captura de ${titulo}`}
-       class:list={["h-72 w-full object-cover", invertido && "md:order-first"]} />
+    class:list={["h-72 w-full object-cover", invertido && "md:order-first"]} />
 
-      transition hover:-translate-y-1 hover:shadow-x1
+      <article class="grid overflow-hidden rounded-2xl bg-panel shadow-sm transition hover:-translate-y-1 hover:shadow-xl md:grid-cols-2"></article>
 </article>
