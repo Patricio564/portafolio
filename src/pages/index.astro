@@ -9,7 +9,9 @@ import BotonTema from "../components/BotonTema.astro";
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width" />
-    <title>Patricio Muñoz Herras</title>
+    <title>Patricio Muñoz Herras | Desarrollador web</title>
+    <meta name="description" content="Portafolio de Patricio Muñoz Herras, desarrollador web en formación." />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 
     <script is:inline>
   const tema = localStorage.getItem("tema");
@@ -21,7 +23,7 @@ import BotonTema from "../components/BotonTema.astro";
 
   <body class="bg-fondo text-texto">
     <Petalos />
-    <nav class="sticky top-0 z-10 flex gap-6 bg-panel px-6 py-4 text-sm font-semibold shadow-sm">
+    <nav class="sticky top-0 z-10 flex flex-wrap items-center gap-x-6 gap-y-2 bg-panel px-6 py-4 text-sm font-semibold shadow-sm">
       <span class="mr-auto">PMH</span>
       <a href="#proyectos">Proyectos</a>
       <a href="#sobre-mi">Sobre mí</a>
@@ -35,17 +37,18 @@ import BotonTema from "../components/BotonTema.astro";
         <p class="mt-4 text-lg">Desarrollador web en formación. Aprendo construyendo.</p>
         <a href="#proyectos" class="mt-8 inline-block rounded-full bg-acento px-6 py-3 font-semibold text-fondo">Ver proyectos</a>
       </header>
-      <section id="proyectos" class="space-y-8 py-12">
+      <section id="proyectos" class="scroll-mt-20 space-y-8 py-12">
         <h2 class="text-2xl font-semibold">Proyectos</h2>
         {proyectos.map((p, i) => <BloqueProyecto {...p} invertido={i % 2 === 1} />)}
       </section>
-      <section id="sobre-mi" class="py-12">
+      <section id="sobre-mi" class="scroll-mt-20 py-12">
         <h2 class="mb-4 text-2xl font-semibold">Sobre mí</h2>
-        <p>Ahora practico Astro, typescript y base de datos.</p>
+        <p>Ahora practico Astro, TypeScript y bases de datos.</p>
       </section>
-      <section id="contacto" class="py-12">
+      <section id="contacto" class="scroll-mt-20 py-12">
         <h2 class="mb-4 text-2xl font-semibold">Contacto</h2>
         <a href="mailto:pmherras@gmail.com" class="text-acento underline">Escríbeme por correo</a>
+        <a href="https://github.com/Patricio564" class="ml-6 text-acento underline">Ver mi GitHub</a>
       </section>
     </main>
     <footer class="mt-16 border-t border-texto/10 py-8 text-center text-sm opacity-70">
