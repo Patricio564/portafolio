@@ -13,8 +13,8 @@ export const proyectos: Proyecto[] = [
     imagen: "/portafolio.png",
   },
   {
-    titulo: "Mi biblioteca",
-    descripcion: "En preparación: app en Java.",
+    titulo: "Sobre mí",
+    descripcion: "Soy Patricio Muñoz Herras, estudiante de programación apasionado por la tecnología, el desarrollo web y la inteligencia artificial. Me enfoco en crear proyectos modernos, funcionales e innovadores, combinando mis conocimientos de programación con herramientas de IA. Mi objetivo es seguir aprendiendo, enfrentar nuevos desafíos y crecer profesionalmente como desarrollador de software.",
     tecnologias: ["Java"],
     imagen: "/portafolio.png",
   },
