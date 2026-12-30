@@ -1,11 +1,12 @@
 ---
-const { titulo, descripcion, tecnologias, imagen, invertido } = Astro.props;
+const { titulo, descripcion, tecnologias, imagen, repo, invertido } = Astro.props;
 ---
 <article class="grid overflow-hidden rounded-2xl bg-panel shadow-sm transition hover:-translate-y-1 hover:shadow-xl md:grid-cols-2">
   <div class="flex flex-col justify-center p-8">
     <h3 class="text-3xl font-bold">{titulo}</h3>
     <p class="mt-3">{descripcion}</p>
     <p class="mt-4 text-sm opacity-70">{tecnologias.join(" · ")}</p>
+    <a href={repo} class="mt-4 font-semibold text-acento underline">Ver código</a>
   </div>
   <img src={imagen} alt={`Captura de ${titulo}`}
     class:list={["h-72 w-full object-cover", invertido && "md:order-first"]} />
