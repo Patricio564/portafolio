@@ -4,7 +4,20 @@ import { proyectos } from "../data/proyectos";
 import "../styles/global.css";
 import Petalos from "../components/Petalos.astro";
 import BotonTema from "../components/BotonTema.astro";
+
+
+const habilidades = [
+{area: "Frontend", items: "HTML, CSS, JavaScript"},
+{area: "Herramientas", items: "Astro, Tailwind, Git, GitHub, Vercel"},
+{area: "Aprendiendo", items: "TypeScript y bases de datos"},
+];
+
 ---
+
+
+
+
+  
 <html lang="es" class="scroll-smooth">
   <head>
     <meta charset="utf-8" />
@@ -26,6 +39,7 @@ import BotonTema from "../components/BotonTema.astro";
     <nav class="sticky top-0 z-10 flex flex-wrap items-center gap-x-6 gap-y-2 bg-panel px-6 py-4 text-sm font-semibold shadow-sm">
       <span class="mr-auto">PMH</span>
       <a href="#proyectos">Proyectos</a>
+      <a href="#habilidades">Habilidades</a>
       <a href="#sobre-mi">Sobre mí</a>
       <a href="#contacto">Contacto</a>
       <BotonTema />
@@ -41,9 +55,20 @@ import BotonTema from "../components/BotonTema.astro";
         <h2 class="text-2xl font-semibold">Proyectos</h2>
         {proyectos.map((p, i) => <BloqueProyecto {...p} invertido={i % 2 === 1} />)}
       </section>
+      <section id="habilidades" class="scroll-mt-20 py-12">
+  <h2 class="mb-6 text-2xl font-semibold">Habilidades</h2>
+  <ul class="grid gap-4 md:grid-cols-3">
+    {habilidades.map((h) => (
+      <li class="rounded-2xl bg-panel p-6 shadow-sm">
+        <h3 class="font-bold text-acento">{h.area}</h3>
+        <p class="mt-2">{h.items}</p>
+      </li>
+    ))}
+  </ul>
+</section>
       <section id="sobre-mi" class="scroll-mt-20 py-12">
         <h2 class="mb-4 text-2xl font-semibold">Sobre mí</h2>
-        <p class="max-w-2xl">Soy estudiante de programación, interesado en el desarrollo web y la inteligencia artificial. Construyo proyectos apoyándome en IA y busco entender cada parte del código. Ahora practico Astro, TypeScript y bases de datos, y quiero crecer como desarrollador de software.</p>
+        <p class="max-w-2xl">Soy estudiante de programación, interesado en el desarrollo web y la inteligencia artificial. Construyo proyectos apoyándome en IA y busco entender cada parte del código. Ahora practico Astro, TypeScript y bases de datos, y quiero crecer como desarrollador de software.</p>       
       </section>
       <section id="contacto" class="scroll-mt-20 py-12">
         <h2 class="mb-4 text-2xl font-semibold">Contacto</h2>
