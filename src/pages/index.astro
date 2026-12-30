@@ -7,9 +7,9 @@ import BotonTema from "../components/BotonTema.astro";
 
 
 const habilidades = [
-{area: "Frontend", items: "HTML, CSS, JavaScript"},
-{area: "Herramientas", items: "Astro, Tailwind, Git, GitHub, Vercel"},
-{area: "Aprendiendo", items: "TypeScript y bases de datos"},
+  { icono: "🎨", area: "Frontend", items: "HTML, CSS, JavaScript" },
+  { icono: "🛠️", area: "Herramientas", items: "Astro, Tailwind, Git, GitHub, Vercel" },
+  { icono: "🌱", area: "Aprendiendo", items: "TypeScript y bases de datos" },
 ];
 
 ---
@@ -60,6 +60,7 @@ const habilidades = [
   <ul class="grid gap-4 md:grid-cols-3">
     {habilidades.map((h) => (
       <li class="rounded-2xl bg-panel p-6 shadow-sm">
+        <span class="text-4xl" aria-hidden="true">{h.icono}</span>
         <h3 class="font-bold text-acento">{h.area}</h3>
         <p class="mt-2">{h.items}</p>
       </li>
